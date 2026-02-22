@@ -1,0 +1,24 @@
+# compile verilog/system verilog design source files
+sv xil_defaultlib  \
+"../../../../APB_computer.srcs/sources_1/new/ALU.sv" \
+"../../../../APB_computer.srcs/sources_1/new/APB_Master.sv" \
+"../../../../APB_computer.srcs/sources_1/new/BTN_APB.sv" \
+"../../../../APB_computer.srcs/sources_1/new/MEAN_APB.sv" \
+"../../../../APB_computer.srcs/sources_1/new/MUX.sv" \
+"../../../../APB_computer.srcs/sources_1/new/PC.sv" \
+"../../../../APB_computer.srcs/sources_1/new/PWM_APB.sv" \
+"../../../../APB_computer.srcs/sources_1/new/RALU.sv" \
+"../../../../APB_computer.srcs/sources_1/new/REGISTER_FILE.sv" \
+"../../../../APB_computer.srcs/sources_1/new/REG_ZERO_FLAG.sv" \
+"../../../../APB_computer.srcs/sources_1/new/computer_APB.sv" \
+"../../../../APB_computer.srcs/sources_1/new/control_block.sv" \
+"../../../../APB_computer.srcs/sources_1/new/data_mem_APB_Slave.sv" \
+"../../../../APB_computer.srcs/sources_1/new/instr_mem.sv" \
+"../../../../APB_computer.srcs/sources_1/new/procesorAPB.sv" \
+"../../../../APB_computer.srcs/sim_1/new/computerAPB_MEAN_TB.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
